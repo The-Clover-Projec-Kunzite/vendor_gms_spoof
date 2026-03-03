@@ -425,8 +425,6 @@ existing_meta["VERSION.INCREMENTAL"] = build_inc
 existing_meta["VERSION.RELEASE"] = RELEASE
 existing_meta["VERSION.SECURITY_PATCH"] = security_patch
 existing_meta["VERSION.DEVICE_INITIAL_SDK_INT"] = str(initial_sdk)
-existing_meta["TYPE"] = "user"
-existing_meta["TAGS"] = "release-keys"
 
 with open(out_file, "w") as f:
     json.dump(existing_meta, f, indent=4)
