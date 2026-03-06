@@ -1,13 +1,13 @@
 {
     "MANUFACTURER": "Google",
-    "MODEL": "Pixel 7a",
-    "FINGERPRINT": "google/lynx_beta/lynx:CANARY/ZP11.261016.008/16754936:user/release-keys",
+    "MODEL": "Pixel 11 Pro",
+    "FINGERPRINT": "google/grizzly_beta/grizzly:CANARY/ZP11.261016.008/16754936:user/release-keys",
     "BRAND": "google",
-    "PRODUCT": "lynx_beta",
-    "DEVICE": "lynx",
+    "PRODUCT": "grizzly_beta",
+    "DEVICE": "grizzly",
     "ID": "ZP11.261016.008",
     "VERSION.INCREMENTAL": "16754936",
-    "VERSION.RELEASE": "17",
+    "VERSION.RELEASE": "18",
     "VERSION.SECURITY_PATCH": "2026-11-05",
-    "VERSION.DEVICE_INITIAL_SDK_INT": "33"
+    "VERSION.DEVICE_INITIAL_SDK_INT": "37"
 }
